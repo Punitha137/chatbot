@@ -9,7 +9,7 @@ import re
 
 from google import genai
 
-GEMINI_API_KEY = "AIzaSyAMjED_UHatDKNSRZbePo1hhdS28HYb1T8"
+GEMINI_API_KEY = ""
 client = genai.Client(api_key=GEMINI_API_KEY)
 
 app = FastAPI()
